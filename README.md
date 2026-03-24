@@ -35,7 +35,7 @@ ClimapX is an intelligent environmental health platform designed to protect peop
 
 ## Author
 
-**vishwar** — [@vishwar-SJ](https://github.com/vishwar-SJ)
+**Deva Kumar M K** — [@vishwar-SJ](https://github.com/devaa-ops)
 
 ## License
 
